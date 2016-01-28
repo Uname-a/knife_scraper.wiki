@@ -23,3 +23,5 @@ For this example we are using python 2.7 and need to also install backports.ssl_
 
 `pip install backports.ssl_match_hostname`
 
+# Running the script
+Using the setup.py utilty with install the current version of sopen into ~/sharpextensions/lib/python2.7/site-packages/sopel - but we don't want to do this. Insatea
