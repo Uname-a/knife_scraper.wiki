@@ -24,4 +24,17 @@ For this example we are using python 2.7 and need to also install backports.ssl_
 `pip install backports.ssl_match_hostname`
 
 # Running the script
-Using the setup.py utilty with install the current version of sopen into ~/sharpextensions/lib/python2.7/site-packages/sopel - but we don't want to do this. Insatea
+Using the setup.py utility will install the current version of sopel into ~/sharpextensions/lib/python2.7/site-packages/sopel - but we don't want to do this. Instead we we run sopel.py which uses the files directly from the repository.
+
+## Configuration
+This assumes that a .sopel directory already exists. If it does not exist it can be created. We will assume that the file default.cfg exists and is properly set up.
+
+To add the SharpExtensions modules set 
+
+`extra=~/current_bot/knife_scraper
+
+## Updating both sopel and SharpExtensions
+
+As long the sopel.py process is started in the ~/current_bot/sopel, sending a [botname]: update command will execute a git pull and properly updated the bot. However, no feedback regarding success or failure is displayed.
+
+To additionally update the modules in the SharpExtensions repository, a second update utility is provided that can be called with the command 'seup'. This will git pull SharpExtensions and run a reload on sopel.
